@@ -1,0 +1,12 @@
+{
+  "url": "http://bsm.unavco.org/bsm/level2/B003/B003.2023.bsm.level2.tar",
+  "status": "200",
+  "utc": "2026-12-09T08:47:52.057582+00:00",
+  "headers": [
+    "http://bsm.unavco.org/bsm/level2/B003/B003.2023.bsm.level2.tar",
+    "Thu, 22 Aug 2024 16:38:38 GMT",
+    "\"1f01b87-de8800-620484a6cffc4\""
+  ],
+  "bytes": 14583808,
+  "sha256": "f7921df4a7e305cc2bc5779b26831e9ae510af2d540f3b0c51ff7dff5704167a"
+}

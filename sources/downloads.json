@@ -1,0 +1,34 @@
+[
+  {
+    "group": "benchmark",
+    "target": "实测重构02/P2/data/gnss_SOPAC_2010_2025.nc",
+    "url": "https://zenodo.org/api/records/24205435/files/gnss_SOPAC_2010_2025.nc/content",
+    "bytes": 49621194,
+    "sha256": "ec0fd470a2dfa174a7045ad99666dccfc0e730f9acd8de776bda69b3f1098887",
+    "md5_upstream": "md5:608a7b59929ff730eec29f1b37310391"
+  },
+  {
+    "group": "benchmark",
+    "target": "实测重构02/P2/data/tremor_events-2010-2025.csv",
+    "url": "https://zenodo.org/api/records/24205435/files/tremor_events-2010-2025.csv/content",
+    "bytes": 61735155,
+    "sha256": "79b6a539ce969b49cc6553c9f899ce81c2b34758dc58734a05c15153a928e29e",
+    "md5_upstream": "md5:5477a04e9733de4d3f8c0d3713e8d945"
+  },
+  {
+    "group": "benchmark",
+    "target": "实测重构02/P2/data/gnss_UNR_2010_2025.nc",
+    "url": "https://zenodo.org/api/records/24205435/files/gnss_UNR_2010_2025.nc/content",
+    "bytes": 79938544,
+    "sha256": "3a742c7228d20b1594f44e36ae8a60fa27ed371451acbb7f47de3313ae739e9e",
+    "md5_upstream": "md5:15550a7be5148e35f506f7ff5d458e76"
+  },
+  {
+    "group": "benchmark",
+    "target": "实测重构02/P2/data/gnss_PANGA_2010_2025.nc",
+    "url": "https://zenodo.org/api/records/24205435/files/gnss_PANGA_2010_2025.nc/content",
+    "bytes": 105429580,
+    "sha256": "50e2a56940aa3f2da47ee51f30ad351a04292e0852da18074197702d5c265e2b",
+    "md5_upstream": "md5:d37f0c9ecf06d45544e482bc4927a0e7"
+  }
+]

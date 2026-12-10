@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+
+# Provider downloads stay local.
+*.part
+/实测重构02/P2/data/gnss_SOPAC_2010_2025.nc
+/实测重构02/P2/data/tremor_events-2010-2025.csv
+/实测重构02/P2/data/gnss_UNR_2010_2025.nc
+/实测重构02/P2/data/gnss_PANGA_2010_2025.nc
+*.nc
+*.pkl
+/互补与取证03/新年份/档案截取/
+/互补与取证03/独立形变/raw/strain/*.tar

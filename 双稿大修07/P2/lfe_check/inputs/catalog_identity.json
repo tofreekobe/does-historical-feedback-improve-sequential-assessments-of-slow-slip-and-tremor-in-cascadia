@@ -1,0 +1,22 @@
+{
+  "catalog_id": 15,
+  "catalog_name": "Ducellier & Creager (2022) -- Southern Cascadia LFEs (478K)",
+  "doi": "10.1029/2021JB022986",
+  "technique": null,
+  "network_codes": null,
+  "region": "Southern Cascadia",
+  "num_events": 477715,
+  "publication_title": "Southern Cascadia LFE Catalog",
+  "start_date": "2004-01-01 00:00:00",
+  "end_date": "2011-12-31 00:00:00",
+  "submitted_by": "CRESCENT",
+  "submission_date": "2026-01-07 21:07:49.294454",
+  "status": "active",
+  "metadata": {
+    "magnitude_type": "N/A",
+    "velocity_model": "N/A",
+    "location_method": "From Plourde et al. (2015)",
+    "detection_method": "Template Matching",
+    "association_method": "Template Matching"
+  }
+}

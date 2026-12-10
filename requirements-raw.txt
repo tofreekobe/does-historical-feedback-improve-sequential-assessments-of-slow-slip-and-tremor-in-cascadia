@@ -1,0 +1,4 @@
+-r requirements.txt
+h5py==3.16.0
+requests==2.34.2
+matplotlib==3.11.1
